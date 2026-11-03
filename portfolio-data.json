@@ -722,6 +722,20 @@
         }
       ],
       "order": 2
+    },
+    {
+      "id": "item-1793725847652",
+      "category": "academic",
+      "listType": "seminars",
+      "title": "[Faculty Development Program] Decoding Qualitative & Mixed Data: IPA, Grounded Theory, Spatial Mapping, and Joint Displays in MAXQDA",
+      "authors": "Leksha Research Centre (OPC)",
+      "year": "2026",
+      "description": "",
+      "link": "",
+      "linkTarget": "custom",
+      "linkText": "View Work / Document",
+      "customFields": [],
+      "order": 3
     }
   ]
 }
