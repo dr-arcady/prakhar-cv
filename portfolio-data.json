@@ -186,7 +186,7 @@
           "value": "December 15-21, 2025"
         }
       ],
-      "order": 1
+      "order": 2
     },
     {
       "id": "item-5",
@@ -685,7 +685,7 @@
           "value": "September 27-October 8, 2021"
         }
       ],
-      "order": 2
+      "order": 3
     },
     {
       "id": "item-1791955830942",
@@ -734,8 +734,13 @@
       "link": "",
       "linkTarget": "custom",
       "linkText": "View Work / Document",
-      "customFields": [],
-      "order": 3
+      "customFields": [
+        {
+          "key": "Duration",
+          "value": "November 2-6, 2026"
+        }
+      ],
+      "order": 1
     }
   ]
 }
